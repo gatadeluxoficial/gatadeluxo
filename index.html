@@ -16,10 +16,10 @@
       --pink:#ff2fb3;
       --pink2:#ff5ad1;
       --line:rgba(255,47,179,.25);
-      --shadow: 0 18px 60px rgba(0,0,0,.55);
+      --shadow:0 18px 60px rgba(0,0,0,.55);
     }
 
-    *{ box-sizing:border-box; }
+    *{box-sizing:border-box}
 
     body{
       margin:0;
@@ -32,24 +32,24 @@
       background:
         radial-gradient(900px 500px at 15% 10%, rgba(255,47,179,.18), transparent 60%),
         radial-gradient(900px 500px at 85% 15%, rgba(255,90,209,.12), transparent 60%),
-        linear-gradient(180deg, #05050a, var(--bg));
+        linear-gradient(180deg,#05050a,var(--bg));
     }
 
     .card{
       width:min(520px,100%);
-      background:linear-gradient(180deg, rgba(255,47,179,.08), rgba(255,47,179,0) 28%), var(--card);
+      background:linear-gradient(180deg,rgba(255,47,179,.08),rgba(255,47,179,0) 28%),var(--card);
       border:1px solid var(--line);
       border-radius:22px;
       box-shadow:var(--shadow);
-      padding:26px 22px;
+      padding:28px 22px;
       text-align:center;
     }
 
     .logo{
       width:150px;
       height:150px;
-      border-radius:22px;
       margin:0 auto 14px;
+      border-radius:22px;
       background:rgba(255,47,179,.08);
       border:1px solid rgba(255,47,179,.22);
       display:grid;
@@ -73,60 +73,65 @@
     .mini{
       display:inline-block;
       margin-top:10px;
-      padding:7px 12px;
+      padding:7px 14px;
       border-radius:999px;
-      background:rgba(255,47,179,.10);
-      border:1px solid rgba(255,47,179,.22);
+      background:rgba(255,47,179,.12);
+      border:1px solid rgba(255,47,179,.25);
       font-size:12px;
-      font-weight:800;
-      color:rgba(243,243,255,.92);
+      font-weight:900;
     }
 
     .desc{
-      margin:14px 0 20px;
+      margin:16px 0 22px;
       color:var(--muted);
       line-height:1.5;
       font-size:14.5px;
     }
 
-    .desc strong{ color:var(--text); }
+    .desc strong{color:var(--text)}
 
     .btns{
       display:grid;
-      gap:12px;
-      margin-top:8px;
+      gap:14px;
     }
 
     a.btn{
       text-decoration:none;
-      padding:14px 14px;
-      border-radius:14px;
+      padding:16px 18px;
+      border-radius:16px;
       font-weight:900;
-      letter-spacing:.2px;
-      border:1px solid rgba(255,47,179,.26);
+      font-size:15px;
+      border:1px solid rgba(255,47,179,.28);
       background:rgba(255,47,179,.08);
       color:var(--text);
       display:flex;
       align-items:center;
       justify-content:center;
-      gap:10px;
-      transition:transform .08s ease, background .15s ease, border-color .15s ease;
+      gap:12px;
+      transition:transform .08s ease,background .15s ease,border-color .15s ease;
     }
 
     a.btn:hover{
       transform:translateY(-1px);
-      background:rgba(255,47,179,.13);
-      border-color:rgba(255,47,179,.45);
+      background:rgba(255,47,179,.14);
+      border-color:rgba(255,47,179,.5);
     }
 
     a.primary{
-      background:linear-gradient(90deg, rgba(255,47,179,.95), rgba(255,90,209,.95));
+      background:linear-gradient(90deg,rgba(255,47,179,.98),rgba(255,90,209,.98));
       border:none;
       color:#0a0a10;
+      box-shadow:0 14px 34px rgba(255,47,179,.35);
+    }
+
+    .icon{
+      width:22px;
+      height:22px;
+      display:inline-flex;
     }
 
     footer{
-      margin-top:16px;
+      margin-top:18px;
       font-size:12px;
       color:rgba(185,185,212,.85);
       line-height:1.4;
@@ -145,7 +150,7 @@
     <h1>Gata de Luxo</h1>
     <div class="mini">Moda íntima • Sexy Shop</div>
 
-    <!-- DESCRIÇÃO -->
+    <!-- TEXTO -->
     <p class="desc">
       Trabalhamos com <strong>conjuntos</strong>, <strong>baby dolls</strong>,
       <strong>calcinhas</strong>, <strong>meias</strong>, <strong>cuecas</strong>,
@@ -154,23 +159,42 @@
 
     <!-- BOTÕES -->
     <div class="btns">
+
+      <!-- WHATSAPP -->
       <a class="btn primary" target="_blank" rel="noopener"
          href="https://wa.me/5547997792589?text=Oi%21+Quero+comprar+na+Gata+de+Luxo+%F0%9F%92%97+Pode+me+mandar+as+novidades%3F">
+        <span class="icon">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 2C6.48 2 2 6.11 2 11.53c0 1.9.55 3.75 1.6 5.35L2 22l5.3-1.7a10.35 10.35 0 0 0 4.7 1.12c5.52 0 10-4.11 10-9.53S17.52 2 12 2zm5.9 14.2c-.25.67-1.2 1.25-1.95 1.4-.52.1-1.18.18-3.45-.73-2.9-1.18-4.75-4.06-4.9-4.24-.15-.18-1.18-1.52-1.18-2.9 0-1.37.75-2.04 1.02-2.32.27-.28.57-.35.76-.35h.55c.18 0 .43-.06.67.5.25.56.82 1.96.9 2.1.07.14.12.3.02.48-.1.18-.15.3-.3.46-.15.16-.32.37-.45.5-.15.12-.3.27-.12.53.17.26.75 1.22 1.62 1.98 1.12.99 2.07 1.3 2.34 1.44.27.14.42.12.57-.07.15-.18.67-.75.85-1 .18-.25.36-.2.6-.1.25.1 1.53.7 1.8.83.26.12.44.18.5.28.07.1.07.58-.17 1.24z"/>
+          </svg>
+        </span>
         Comprar pelo WhatsApp
       </a>
 
+      <!-- SITE -->
       <a class="btn" target="_blank" rel="noopener"
          href="https://loja.infinitepay.io/gatadeluxoficial">
+        <span class="icon">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M7 4h-2l-1 2v2h2l3.6 7.6-1.35 2.45A2 2 0 0 0 10 22h10v-2H10l1.1-2h7.45a2 2 0 0 0 1.8-1.1L24 9H7.4L7 8H4V6h2l1-2zm3 18a2 2 0 1 1 0-4 2 2 0 0 1 0 4zm10 0a2 2 0 1 1 0-4 2 2 0 0 1 0 4z"/>
+          </svg>
+        </span>
         Comprar pelo Site
       </a>
 
+      <!-- MAPS -->
       <a class="btn" target="_blank" rel="noopener"
          href="https://www.google.com/maps/dir/?api=1&destination=Rua%20Riacho%20de%20Santana%202251%2C%20Jardim%20Iriri%C3%BA%2C%20Joinville%20SC">
+        <span class="icon">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 2C8.13 2 5 5.1 5 8.96c0 5.2 7 13.04 7 13.04S19 14.16 19 8.96C19 5.1 15.87 2 12 2zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/>
+          </svg>
+        </span>
         Ir até a Loja
       </a>
+
     </div>
 
-    <!-- ENDEREÇO -->
     <footer>
       Rua Riacho de Santana, 2251<br>
       Jardim Iririú • Joinville/SC
